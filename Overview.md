@@ -16,23 +16,45 @@ Each villager profession has its own set of work orders. Each work order has an 
 
 ## Armorer
 
-TODO: add table of trades
+| Item(s) wanted | Quantity wanted | Item given | Quantity given |
+| --- | --- | --- | --- |
+| Gold Ingot | 24 | Enchanted<sup>1</sup> Diamond Helmet | 1 |
+| Iron Ingot | 50 | Enchanted<sup>1</sup> Diamond Helmet | 1 |
+| Lapis Lazuli | 48 | Enchanted<sup>1</sup> Diamond Leggings | 1 |
+| Coal Block | 6 | Enchanted<sup>1</sup> Diamond Boots | 1 |
+
+[1]: This item is offered with random enchantments between levels 15 and 25. The enchantments are never treasure enchantments.
 
 ## Butcher
 
-TODO: add table of trades
+| Item(s) wanted | Quantitiy | Item given | Quantity given |
+| --- | --- | --- | --- |
+| Coal | 50 | Cooked Beef | 30 |
+| Coal | 40 | Cooked Porkchop | 30 |
+| Raw Cod | 30 | Emerald | 6 |
 
 ## Cartographer
 
-TODO: add table of trades
+| Item(s) wanted | Quantitiy | Item given | Quantity given |
+| --- | --- | --- | --- |
+| Leather | 20 | Emerald | 6 |
+| Ink Sac | 16 | Emerald | 8 |
+| Echo Shard | 3 | Recovery Compass | 1 |
 
 ## Cleric
 
-TODO: add table of trades
+| Item(s) wanted | Quantitiy | Item given | Quantity given |
+| --- | --- | --- | --- |
+| Fermented Spider Eye | 10 | Potion of Healing | 3 |
+| Golden Carrot | 12 | Splash Potion of Weakness (Extended) | 2 |
+| Gunpowder | 20 | Blaze Powder | 5 |
 
 ## Farmer
 
-TODO: add table of trades
+| Item(s) wanted | Quantitiy | Item given | Quantity given |
+| --- | --- | --- | --- |
+| Cocoa Beans | 36 | Golden Apple | 2 |
+| Iron Hoe | 2 | Hay Block | 4 |
 
 ## Fisherman
 
