@@ -1,0 +1,1 @@
+Welcome to the Work Orders wiki! This wiki describes the built-in content added by Work Orders, as well as how to configure the mod and add new content.
