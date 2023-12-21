@@ -16,18 +16,18 @@ Each villager profession has its own set of work orders. Each work order has an 
 
 ## Armorer
 
-| Item(s) wanted | Quantity wanted | Item given | Quantity given |
+| Item wanted | Quantity wanted | Item given | Quantity given |
 | --- | --- | --- | --- |
-| Gold Ingot | 24 | Enchanted<sup>1</sup> Diamond Helmet | 1 |
-| Iron Ingot | 50 | Enchanted<sup>1</sup> Diamond Helmet | 1 |
-| Lapis Lazuli | 48 | Enchanted<sup>1</sup> Diamond Leggings | 1 |
-| Coal Block | 6 | Enchanted<sup>1</sup> Diamond Boots | 1 |
+| Gold Ingot | 24 | Enchanted<sup>*</sup> Diamond Helmet | 1 |
+| Iron Ingot | 50 | Enchanted<sup>*</sup> Diamond Helmet | 1 |
+| Lapis Lazuli | 48 | Enchanted<sup>*</sup> Diamond Leggings | 1 |
+| Coal Block | 6 | Enchanted<sup>*</sup> Diamond Boots | 1 |
 
-[1]: This item is offered with random enchantments between levels 15 and 25. The enchantments are never treasure enchantments.
+<sup>*</sup> This item is offered with random enchantments between levels 15 and 25. The enchantments are never treasure enchantments.
 
 ## Butcher
 
-| Item(s) wanted | Quantitiy | Item given | Quantity given |
+| Item wanted | Quantitiy | Item given | Quantity given |
 | --- | --- | --- | --- |
 | Coal | 50 | Cooked Beef | 30 |
 | Coal | 40 | Cooked Porkchop | 30 |
@@ -35,7 +35,7 @@ Each villager profession has its own set of work orders. Each work order has an 
 
 ## Cartographer
 
-| Item(s) wanted | Quantitiy | Item given | Quantity given |
+| Item wanted | Quantitiy | Item given | Quantity given |
 | --- | --- | --- | --- |
 | Leather | 20 | Emerald | 6 |
 | Ink Sac | 16 | Emerald | 8 |
@@ -43,7 +43,7 @@ Each villager profession has its own set of work orders. Each work order has an 
 
 ## Cleric
 
-| Item(s) wanted | Quantitiy | Item given | Quantity given |
+| Item wanted | Quantitiy | Item given | Quantity given |
 | --- | --- | --- | --- |
 | Fermented Spider Eye | 10 | Potion of Healing | 3 |
 | Golden Carrot | 12 | Splash Potion of Weakness (Extended) | 2 |
@@ -51,42 +51,80 @@ Each villager profession has its own set of work orders. Each work order has an 
 
 ## Farmer
 
-| Item(s) wanted | Quantitiy | Item given | Quantity given |
+| Item wanted | Quantitiy | Item given | Quantity given |
 | --- | --- | --- | --- |
 | Cocoa Beans | 36 | Golden Apple | 2 |
 | Iron Hoe | 2 | Hay Block | 4 |
 
 ## Fisherman
 
-TODO: add table of trades
+| Item wanted | Quantitiy | Item given | Quantity given |
+| --- | --- | --- | --- |
+| Bucket | 6 | Cooked Salmon | 25 |
+| Nautilus Shell | 1 | Enchanted<sup>*</sup> Fishing Rod | 1 |
+| Pufferfish | 20 | Scute | 3 |
+
+<sup>*</sup> This item is offered with random enchantments between levels 18 and 28. The enchantments are never treasure enchantments.
 
 ## Fletcher
 
-TODO: add table of trades
+| Item wanted | Quantitiy | Item given | Quantity given |
+| --- | --- | --- | --- |
+| Iron Ingot | 24 | Arrow of Poison II | 12 |
+| Leather | 20 | Arrow of Slowness II | 12 |
+| Spectral Arrow | 12 | Enchanted<sup>*</sup> | 1 |
+
+<sup>*</sup> This item is offered with random enchantments between levels 15 and 25. The enchantments are never treasure enchantments.
 
 ## Leatherworker
 
-TODO: add table of trades
+| Item wanted | Quantitiy | Item given | Quantity given |
+| --- | --- | --- | --- |
+| Rabbit Hide | 16 | Leather | 24 |
+| Phantom Membrane | 4 | Emerald | 4 |
 
 ## Librarian
 
-TODO: add table of trades
+| Item(s) wanted | Quantitiy | Item given | Quantity given |
+| --- | --- | --- | --- |
+| Candle | 4 | Book | 10 |
+| Emerald | 40 | Enchanted Book<sup>*</sup> | 1 |
+
+<sup>*</sup> This item is offered with random enchantments between levels 50 and 70. The enchantments *may include treasure enchantments*.
 
 ## Mason
 
-TODO: add table of trades
+| Item wanted | Quantitiy | Item given | Quantity given |
+| --- | --- | --- | --- |
+| Iron Pickaxe | 2 | Nether Quartz | 16 |
+| Deepslate | 20 | Emerald | 4 |
+| Clay Ball | 48 | TNT | 6 |
 
 ## Shepherd
 
-TODO: add table of trades
+| Item wanted | Quantitiy | Item given | Quantity given |
+| --- | --- | --- | --- |
+| Shears | 2 | Emerald | 6 |
+| Wheat | 14 | White Wool | 36 |
+| Cyan Dye | 16 | Lead | 3 |
 
 ## Toolsmith
 
-TODO: add table of trades
+| Item wanted | Quantitiy | Item given | Quantity given |
+| --- | --- | --- | --- |
+| Diamond | 14 | Enchanted<sup>*</sup> Diamond Pickaxe | 1 |
+| Lava Bucket | 2 | Enchanted<sup>*</sup> Diamond Shovel | 1 |
+| Blast Furnace | 2 | Enchanted<sup>*</sup> Diamond Axe | 1 |
+
+<sup>*</sup> This item is offered with random enchantments between levels 15 and 25. The enchantments are never treasure enchantments.
 
 ## Weaponsmith
 
-TODO: add table of trades
+| Item wanted | Quantitiy | Item given | Quantity given |
+| --- | --- | --- | --- |
+| Diamond | 13 | Enchanted<sup>*</sup> Diamond Sword | 1 |
+| Blast Furnace | 2 | Enchanted<sup>*</sup> Diamond Axe | 1 |
+| Heart of the Sea | 1 | Trident | 1 |
 
 ## Custom professions
 
