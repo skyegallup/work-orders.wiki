@@ -88,9 +88,12 @@ Each villager profession has its own set of work orders. Each work order has an 
 | Item(s) wanted | Quantitiy | Item given | Quantity given |
 | --- | --- | --- | --- |
 | Candle | 4 | Book | 10 |
-| Emerald | 40 | Enchanted Book<sup>*</sup> | 1 |
+| ~~Emerald~~ | ~~40~~ | ~~Enchanted Book<sup>*</sup>~~ | ~~1~~ |
 
 <sup>*</sup> This item is offered with random enchantments between levels 50 and 70. The enchantments *may include treasure enchantments*.
+
+> [!WARNING]
+> **Note for 1.2.0:** The enchanted book trade has been temporarily disabled due to a bug that prevents the enchanted book from receiving enchantments. This will be resolved in a future update.
 
 ## Mason
 
